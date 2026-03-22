@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# editor / temp
+*.swp
+*.swo
+*~
+
+# helm temp unpacked dirs you may create manually while testing
+/tmp-chart/
+rendered.yaml
+
+# optional local values files
+values.local.yaml
+*.local.yaml
