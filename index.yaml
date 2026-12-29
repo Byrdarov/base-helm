@@ -3,7 +3,7 @@ entries:
   base-helm:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-03-22T19:52:41.917431+02:00"
+    created: "2026-12-29T16:20:05.015847+02:00"
     description: A Helm chart for Kubernetes
     digest: 18c0f953b2394cf35e3ac5089a12a6e853582370819435ef5b44b864c6876c4d
     name: base-helm
@@ -13,7 +13,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-03-22T19:52:41.916529+02:00"
+    created: "2026-12-29T16:20:05.014253+02:00"
     description: A Helm chart for Kubernetes
     digest: ffefd795108c01585a7b81f9c33c9294fd6f225d923d2906c39dd06c056c7f5f
     name: base-helm
@@ -21,4 +21,15 @@ entries:
     urls:
     - https://byrdarov.github.io/base-helm/base-helm-1.0.0.tgz
     version: 1.0.0
-generated: "2026-03-22T19:52:41.915573+02:00"
+  last-toast:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-29T16:20:05.015943+02:00"
+    description: The Last Toast murder mystery companion
+    digest: de8825a31f4bb458255d1727fb1faa7137241301312b41ba333d55beab161862
+    name: last-toast
+    type: application
+    urls:
+    - https://byrdarov.github.io/base-helm/last-toast-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-29T16:20:05.010259+02:00"
