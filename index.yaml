@@ -23,6 +23,16 @@ entries:
     version: 1.0.0
   last-toast:
   - apiVersion: v2
+    appVersion: 0.1.2
+    created: "2026-12-31T13:21:56.747736+02:00"
+    description: The Last Toast murder mystery companion
+    digest: aa905cd6a205b09828671187a9534d1c73bd51af39acecca7c8bbefd07fbd5e4
+    name: last-toast
+    type: application
+    urls:
+    - https://byrdarov.github.io/base-helm/last-toast-0.1.2.tgz
+    version: 0.1.2
+  - apiVersion: v2
     appVersion: 0.1.1
     created: "2026-12-29T18:40:08.200385+02:00"
     description: The Last Toast murder mystery companion
@@ -42,4 +52,4 @@ entries:
     urls:
     - https://byrdarov.github.io/base-helm/last-toast-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-29T18:40:08.200012+02:00"
+generated: "2026-12-31T13:21:56.74739+02:00"
