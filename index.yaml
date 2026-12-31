@@ -3,7 +3,7 @@ entries:
   base-helm:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-29T16:20:05.015847+02:00"
+    created: "2026-12-31T14:36:20.282893+02:00"
     description: A Helm chart for Kubernetes
     digest: 18c0f953b2394cf35e3ac5089a12a6e853582370819435ef5b44b864c6876c4d
     name: base-helm
@@ -13,7 +13,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-29T16:20:05.014253+02:00"
+    created: "2026-12-31T14:36:20.282076+02:00"
     description: A Helm chart for Kubernetes
     digest: ffefd795108c01585a7b81f9c33c9294fd6f225d923d2906c39dd06c056c7f5f
     name: base-helm
@@ -23,8 +23,18 @@ entries:
     version: 1.0.0
   last-toast:
   - apiVersion: v2
+    appVersion: 0.1.3
+    created: "2026-12-31T14:36:20.283566+02:00"
+    description: The Last Toast murder mystery companion
+    digest: e958835075cd66e9b771b532d1ad11fe55873d70fa9811def1d935618dd7e752
+    name: last-toast
+    type: application
+    urls:
+    - https://byrdarov.github.io/base-helm/last-toast-0.1.3.tgz
+    version: 0.1.3
+  - apiVersion: v2
     appVersion: 0.1.2
-    created: "2026-12-31T13:21:56.747736+02:00"
+    created: "2026-12-31T14:36:20.283411+02:00"
     description: The Last Toast murder mystery companion
     digest: aa905cd6a205b09828671187a9534d1c73bd51af39acecca7c8bbefd07fbd5e4
     name: last-toast
@@ -34,7 +44,7 @@ entries:
     version: 0.1.2
   - apiVersion: v2
     appVersion: 0.1.1
-    created: "2026-12-29T18:40:08.200385+02:00"
+    created: "2026-12-31T14:36:20.283226+02:00"
     description: The Last Toast murder mystery companion
     digest: 4a45c8ebfd4b75fbe06ae8c87dc1a1971b788f9e5c185ba3dfe088ccadf8bb4f
     name: last-toast
@@ -44,7 +54,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-29T16:20:05.015943+02:00"
+    created: "2026-12-31T14:36:20.283089+02:00"
     description: The Last Toast murder mystery companion
     digest: de8825a31f4bb458255d1727fb1faa7137241301312b41ba333d55beab161862
     name: last-toast
@@ -52,4 +62,4 @@ entries:
     urls:
     - https://byrdarov.github.io/base-helm/last-toast-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-31T13:21:56.74739+02:00"
+generated: "2026-12-31T14:36:20.281251+02:00"
